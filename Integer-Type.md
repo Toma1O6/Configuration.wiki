@@ -2,7 +2,7 @@ This type holds `integer` object.
 
 This type is [Ranged](https://github.com/Toma1O6/Configuration/blob/master/src/main/java/dev/toma/configuration/internal/Ranged.java)
 
-This type supports different display types
+This type supports different [display types](https://github.com/Toma1O6/Configuration/wiki/NumberDisplayType)
 
 ## Special methods
 ### `setDisplay(NumberDisplayType)`

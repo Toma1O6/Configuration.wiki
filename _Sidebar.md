@@ -14,7 +14,7 @@
 - Object
 - Color
 3. Special classes
-- Nameable
+- [Nameable](https://github.com/Toma1O6/Configuration/wiki/Nameable)
 - Wrapped
 - [NumberDisplayType](https://github.com/Toma1O6/Configuration/wiki/NumberDisplayType)
 - ComponentFactory

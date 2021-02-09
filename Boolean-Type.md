@@ -1,4 +1,4 @@
-This type holds `boolean` object.
+Holds `boolean` object.
 
 ## Creating instances
 - Using Constructor (this is not recommended)

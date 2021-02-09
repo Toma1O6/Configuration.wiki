@@ -16,5 +16,5 @@
 3. Special classes
 - Nameable
 - Wrapped
-- NumberDisplayType
+- [NumberDisplayType](https://github.com/Toma1O6/Configuration/wiki/NumberDisplayType)
 - ComponentFactory

@@ -15,4 +15,4 @@ You can override this to create your own implementation of `ConfigCreator`. This
 Do you want custom background in UI? Override this and return your instance of `BackgroundRenderer`.
 Do not create instance inside this method because this method is triggered with every config screen creation.
 
-## Implementation example
+## [Implementation example](https://github.com/Toma1O6/Configuration/blob/master/src/main/java/dev/toma/configuration/example/ExampleConfig.java)

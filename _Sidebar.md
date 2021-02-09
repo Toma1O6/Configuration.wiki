@@ -4,7 +4,7 @@
 - [Plugin Setup](https://github.com/Toma1O6/Configuration/wiki/Create-plugin)
 - [Plugin Implementation](https://github.com/Toma1O6/Configuration/wiki/Plugin-implementation)
 2. Object Types
-- Boolean
+- [Boolean](https://github.com/Toma1O6/Configuration/wiki/Boolean-Type)
 - Integer
 - Double
 - String

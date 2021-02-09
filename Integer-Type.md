@@ -1,7 +1,5 @@
-Holds `integer` object.
-
-Is [Ranged](https://github.com/Toma1O6/Configuration/blob/master/src/main/java/dev/toma/configuration/internal/Ranged.java)
-
+Holds `integer` object.\
+Is [Ranged](https://github.com/Toma1O6/Configuration/blob/master/src/main/java/dev/toma/configuration/internal/Ranged.java)\
 Supports different [display types](https://github.com/Toma1O6/Configuration/wiki/NumberDisplayType)
 
 ## Special methods

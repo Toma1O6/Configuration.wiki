@@ -10,7 +10,7 @@ Changes how this type is rendered in UI
 
 ## Creating instances
 - Using Constructor (not recommended)
-- `ConfigCreator#createInt(ID, value, min, max, description[])`
+- `ConfigCreator#createInt(ID, value, min, max, description[])`\
 This method will throw `IllegalArgumentException` when `max` value is smaller than `min`
-- `ConfigCreator#createInt(ID, value, description[])`
+- `ConfigCreator#createInt(ID, value, description[])`\
 Creates unbounded type

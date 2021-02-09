@@ -6,7 +6,7 @@
 2. Object Types
 - [Boolean](https://github.com/Toma1O6/Configuration/wiki/Boolean-Type)
 - [Integer](https://github.com/Toma1O6/Configuration/wiki/Integer-Type)
-- Double
+- [Double](https://github.com/Toma1O6/Configuration/wiki/Decimal-Type)
 - String
 - Array
 - Enum

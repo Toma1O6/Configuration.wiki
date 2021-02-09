@@ -13,6 +13,7 @@
 - List
 - Object
 - Color
+- Defining your own types
 3. Special classes
 - [Nameable](https://github.com/Toma1O6/Configuration/wiki/Nameable)
 - Wrapped

@@ -17,5 +17,6 @@
 3. Special classes
 - [Nameable](https://github.com/Toma1O6/Configuration/wiki/Nameable)
 - Wrapped
+- Restriction
 - [NumberDisplayType](https://github.com/Toma1O6/Configuration/wiki/NumberDisplayType)
 - ComponentFactory

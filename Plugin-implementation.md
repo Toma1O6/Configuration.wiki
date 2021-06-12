@@ -1,18 +1,16 @@
-`ConfigPlugin` provides few methods which must be implemented by your mod and some default ones
+`IConfigPlugin` provides few methods which must be implemented by your mod and some default ones
 
-## Methods to implement
+## Mandatory methods
 ### `getModID`
 This is really simple. Just return your mod's ID
 
-### `buildConfigStructure`
-This is base of your config. Use supplied `ConfigCreator` to instantiate and assign config types
+### `buildConfig`
+This is base of your config. Use supplied `IConfigWriter` to instantiate and assign config types
 
 ## Default methods
-### `builder`
-You can override this to create your own implementation of `ConfigCreator`. This instance is then passed into `buildConfigStructure` method
+### `getConfigFilename`
+Allows you to control name of your config file. By default it's the same as your mod ID
 
-### `getBackgroundRenderer`
-Do you want custom background in UI? Override this and return your instance of `BackgroundRenderer`.
-Do not create instance inside this method because this method is triggered with every config screen creation.
-
-## [Implementation example](https://github.com/Toma1O6/Configuration/blob/master/src/main/java/dev/toma/configuration/example/ExampleConfig.java)
+### `getClientHandles`
+Do you want custom background in UI? Or even completely custom UI? Then overide this method.
+**Do not create instance inside this method because this method is triggered with every config screen creation.**

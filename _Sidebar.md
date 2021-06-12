@@ -23,3 +23,7 @@
 - IObjectSpec
 - IRestriction
 - [NumberDisplayType](https://github.com/Toma1O6/Configuration/wiki/NumberDisplayType)
+4. Utility classes
+- NameableWrapper
+- Restrictions
+- ConfigSortIndexes

@@ -16,7 +16,7 @@
 - Color
 - Creating your own types
 3. Special classes
-- [INameable](https://github.com/Toma1O6/Configuration/wiki/Nameable)
+- [INameable](https://github.com/Toma1O6/Configuration/wiki/INameable)
 - IConfigWriter
 - IBounded
 - IFormatted

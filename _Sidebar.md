@@ -17,11 +17,11 @@
 - Creating your own types
 3. Special classes
 - [INameable](https://github.com/Toma1O6/Configuration/wiki/INameable)
-- IConfigWriter
+- [IConfigWriter](https://github.com/Toma1O6/Configuration/wiki/IConfigWriter)
 - [IBounded](https://github.com/Toma1O6/Configuration/wiki/IBounded)
 - [IFormatted](https://github.com/Toma1O6/Configuration/wiki/IFormatted)
-- IObjectSpec
-- IRestriction
+- [IObjectSpec](https://github.com/Toma1O6/Configuration/wiki/IObjectSpec)
+- [IRestriction](https://github.com/Toma1O6/Configuration/wiki/IRestriction)
 - [NumberDisplayType](https://github.com/Toma1O6/Configuration/wiki/NumberDisplayType)
 4. Utility classes
 - NameableWrapper

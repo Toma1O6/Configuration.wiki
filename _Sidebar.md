@@ -18,8 +18,8 @@
 3. Special classes
 - [INameable](https://github.com/Toma1O6/Configuration/wiki/INameable)
 - IConfigWriter
-- IBounded
-- IFormatted
+- [IBounded](https://github.com/Toma1O6/Configuration/wiki/IBounded)
+- [IFormatted](https://github.com/Toma1O6/Configuration/wiki/IFormatted)
 - IObjectSpec
 - IRestriction
 - [NumberDisplayType](https://github.com/Toma1O6/Configuration/wiki/NumberDisplayType)

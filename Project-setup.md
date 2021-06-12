@@ -1,13 +1,29 @@
-- [Download](https://github.com/Toma1O6/Configuration/releases) latest mod jar
-- Put this file into `project_root/libs`
-- Open your `build.gradle` file
-- Add this into your `build.gradle` file
+- Navigate to your `build.gradle` file
+- Add these code blocks:
 ```
-dependencies {
-   compile files('libs/configuration-MC_VERSION-RELEASE_VERSION.jar')
+repositories {
+    maven {
+        url = "https://www.cursemaven.com"
+    }
 }
 ```
-- Replace `MC_VERSION` and `RELEASE_VERSION` with actual ones
-- Refresh gradle project
-- _Optional_ [Download](https://github.com/Toma1O6/Configuration/releases) and attach sources
- 
+and
+```
+dependencies {
+    compile 'curse.maven:configuration-444699:<fileID>'
+}
+```
+- Refresh your gradle project
+---
+
+File IDs (can be found on curseforge when you click on specific file - it's visible in URL)
+| Version | File ID |
+| ------- | ------- |
+| 1.12.2  | 3241921 |
+| 1.14.4  | 3226029 |
+| 1.15.2  | 3226030 |
+| 1.16.5  | 3349512 |
+
+## Additional notes
+It's worth also downloading sources which contain documentation on methods and it will make your development much better.
+Sources can be found under [Releases](https://github.com/Toma1O6/Configuration/releases)

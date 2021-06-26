@@ -20,7 +20,7 @@ This method is called on **`CLIENT SIDE`** and references client only classes so
 ***
 
 And we have reached the last and the most important method for you and your config
-### 'buildConfig'
+### `buildConfig`
 Inside this method you should create instances of your config types and assign them. This method supplies one parameter - `IConfigWriter`. All config types must be instanciated by the writer, as it's creating config structure internally. <br/>
 
 Next tutorial is *Creating basic data types* where we will add primitive types into our little config.

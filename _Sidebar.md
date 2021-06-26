@@ -2,19 +2,11 @@
 1. Setup
 - [Project Setup](https://github.com/Toma1O6/Configuration/wiki/Project-setup)
 - [Plugin Setup](https://github.com/Toma1O6/Configuration/wiki/Create-plugin)
+2. Simple config creation
 - [Plugin Implementation](https://github.com/Toma1O6/Configuration/wiki/Plugin-implementation)
-2. Object Types
-- IConfigType
-- [Boolean](https://github.com/Toma1O6/Configuration/wiki/Boolean-Type)
-- [Integer](https://github.com/Toma1O6/Configuration/wiki/Integer-Type)
-- [Double](https://github.com/Toma1O6/Configuration/wiki/Decimal-Type)
-- String
-- Array
-- Enum
-- List
-- Object
-- Color
-- Creating your own types
+- Creating basic data types
+- Creating basic data structures
+- Creating custom types
 3. UI customization
 - Introduction to UI customization
 - Simple widget stylization

@@ -4,4 +4,4 @@ Instance is provided to you by `IConfigPlugin#buildConfig` and `IObjectSpec#getW
 Provides many methods for creating `IConfigType` instances of which most of them are straightforward. However there is one special method which you'll use when you have custom `IConfigType` implementation and that is
 
 ### `IConfigWriter#write(IConfigType)`
-Allows you to insert any `IConfigType` implementation into internal structure. This is called by all it's other methods (in vanilla implementation)
+Allows you to insert any `IConfigType` implementation into internal structure. This is called by all it's other methods

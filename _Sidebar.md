@@ -15,7 +15,15 @@
 - Object
 - Color
 - Creating your own types
-3. Special classes
+3. UI customization
+- Introduction to UI customization
+- Simple widget stylization
+- Custom widget renderers
+- Changing widget placement
+- Creating custom widgets
+- Background
+- IScreenFactory
+4. Special classes
 - [INameable](https://github.com/Toma1O6/Configuration/wiki/INameable)
 - [IConfigWriter](https://github.com/Toma1O6/Configuration/wiki/IConfigWriter)
 - [IBounded](https://github.com/Toma1O6/Configuration/wiki/IBounded)
@@ -23,7 +31,7 @@
 - [IObjectSpec](https://github.com/Toma1O6/Configuration/wiki/IObjectSpec)
 - [IRestriction](https://github.com/Toma1O6/Configuration/wiki/IRestriction)
 - [NumberDisplayType](https://github.com/Toma1O6/Configuration/wiki/NumberDisplayType)
-4. Utility classes
+5. Utility classes
 - NameableWrapper
 - Restrictions
 - ConfigSortIndexes

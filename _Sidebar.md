@@ -4,7 +4,7 @@
 - [Plugin Setup](https://github.com/Toma1O6/Configuration/wiki/Create-plugin)
 2. Simple config creation
 - [Plugin Implementation](https://github.com/Toma1O6/Configuration/wiki/Plugin-implementation)
-- Creating basic data types
+- [Creating basic data types](https://github.com/Toma1O6/Configuration/wiki/Creating-basic-data-types)
 - Creating basic data structures
 - Creating custom types
 3. UI customization

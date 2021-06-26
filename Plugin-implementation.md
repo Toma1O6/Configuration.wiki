@@ -24,4 +24,4 @@ And we have reached the last and the most important method for you and your conf
 Inside this method you should create instances of your config types and assign them. This method supplies one parameter - `IConfigWriter`. All config types must be instanciated by the writer, as it's creating config structure internally. <br/>
 <br/>
 <br/>
-Next tutorial is *Creating basic data types* where we will add primitive types into our little config.
+Next tutorial is *[Creating basic data types](https://github.com/Toma1O6/Configuration/wiki/Creating-basic-data-types)* where we will add primitive types into our little config.

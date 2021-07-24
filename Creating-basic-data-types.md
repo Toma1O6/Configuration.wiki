@@ -33,3 +33,31 @@ The same method applies to `double` types, but since it's decimal number you may
 ```java
 imFormattedDouble = writer.writeDouble("Formatted double", 0.123D, "This number will be always formatted to 2 decimal spaces").setFormatting(new DecimalFormat("#.##"));
 ```
+
+And last supported basic data type is `String`. Let's implement it to our little config.
+```java
+public static StringType imString;
+public static StringType imStringInResourceLocationFormat;
+public static ColorType imRGBColor;
+```
+We have defined 2 string types and one color type (which is internally just string with `IRestriction<String>`). So now we need to initialize them.
+The first string is pretty much straighforward, same as number types above:
+```java
+imString = writer.writeString("ImString", "Value", "This is a string with default value of \"Value\"");
+```
+But what if we need string in specific pattern for `ResourceLocation`s for example? We can add input validation (`Pattern` in this case) using the `IConfigWriter`:
+```java
+imStringInResourceLocationFormat = writer.writeRestrictedString("ResourceLocation", "namespace:folder/path", Restrictions.restrictStringByPattern(Pattern.compile("[a-z]+:[a-z_/]+(\\.[a-z]+)?"), false, "Invalid format"), "This is a string in resourcelocation format");
+```
+This is quite long line, so let's break it down. The method called on the `writer` is `IConfigWriter#writeRestrictedString(String, String, IRestriction<String>, String...)`. We used helper class `Restrictions` provided by this library and called `Restrictions#restrictStringByPattern(Pattern, Boolean, String...)` which returned new instance of `IRestriction<String>`. The boolean parameter decided whether the pattern will be displayed in description or not and the `String...` is error which gets displayed when input validation fails.
+
+Now we're just missing the color initialization.
+```java
+imRGBColor = writer.writeColorRGB("RGB", "#00C2FF", "RGB color");
+```
+Now we have defined configurable color which will be also displayed the config UI. We can use also `IConfigWriter#writeColorARGB` for colors in ARGB format or `IConfigWriter#writeColor(String, String, IRestriction<String>, String...)` for custom color patterns.
+```
+!!! All colors must start with # character in current implementation !!!
+```
+
+Now we know everything we need to create basic config.

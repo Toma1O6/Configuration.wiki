@@ -10,7 +10,7 @@ repositories {
 and
 ```
 dependencies {
-    compile 'curse.maven:configuration-444699:<fileID>'
+    compile fg.deobf('curse.maven:configuration-444699:<fileID>')
 }
 ```
 - Refresh your gradle project

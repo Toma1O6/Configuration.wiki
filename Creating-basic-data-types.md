@@ -29,3 +29,7 @@ First number parameter is default value, second is `MIN` value and third is `MAX
 ```java
 imBoundedInt = writer.writeBoundedInt("Bounded int", 123, 100, 150, "This is bounded int with bounds from 100 to 150");
 ```
+The same method applies to `double` types, but since it's decimal number you may want to change it's formatting. All you have to do is to call `DoubleType#setFormatting(DecimalFormat)` on the object returned by `IConfigWriter`. Here's an example:
+```java
+imFormattedDouble = writer.writeDouble("Formatted double", 0.123D, "This number will be always formatted to 2 decimal spaces").setFormatting(new DecimalFormat("#.##"));
+```

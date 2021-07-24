@@ -25,6 +25,7 @@ You may have noticed that we have created multiple fields for each type. That's 
 imInt = writer.writeInt("ImInt", 123, "This is an integer value with default java Integer bounds");
 ```
 This creates int value with bounds from `Integer.MIN_VALUE` to `Integer.MAX_VALUE`. But we want custom bounds. Luckily the `IConfigWriter` has our back, because we just need 2 extra parameters for it.
+First number parameter is default value, second is `MIN` value and third is `MAX` value.
 ```java
 imBoundedInt = writer.writeBoundedInt("Bounded int", 123, 100, 150, "This is bounded int with bounds from 100 to 150");
 ```

@@ -22,7 +22,7 @@ File IDs (can be found on curseforge when you click on specific file - it's visi
 | 1.12.2  | 3241921 |
 | 1.14.4  | 3226029 |
 | 1.15.2  | 3226030 |
-| 1.16.5  | 3365669 |
+| 1.16.5  | 3528605 |
 
 ## Additional notes
 It's worth also downloading sources which contain documentation on methods and it will make your development much better.

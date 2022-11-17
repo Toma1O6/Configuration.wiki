@@ -24,6 +24,19 @@ dependencies {
 
 File IDs (can be found on curseforge when you click on specific file - its the last component of URL)
 
+Or if you don't want to use curseforge maven, you can download the .jar file, put it into `libs` folder in your project (or name it whatever you want) and declare flatdir repository
+```
+repositories {
+    flatDir {
+        dir 'libs'
+    }
+}
+
+dependencies {
+    implementation fg.deobf("dev.toma.configuration:configuration-forge-1.19.2:2.0.0") // FORGE
+    modImplementation "dev.toma.configuration:configuration-fabric-1.19.2:2.0.0" // FABRIC
+}
+```
 ## Additional notes
 It's worth also downloading sources which contain documentation on methods and it will make your development much better.
 Sources can be found under [Releases](https://github.com/Toma1O6/Configuration/releases)

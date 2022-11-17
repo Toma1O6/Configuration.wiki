@@ -76,4 +76,4 @@ public class MyMod {
 
 Currently supported formats are `JSON`, `PROPERTIES` or `YAML`. However you're free to provide your own format.\
 
-Now you're done, if you did everything correctly then you have functional config
+Now you're done, if you did everything correctly then you have functional config. Or you can [further improve your config](https://github.com/Toma1O6/Configuration/wiki/Improving-config-values).

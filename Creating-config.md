@@ -2,7 +2,7 @@
 Config creation is really simple - all you have to do is to create new class and add `@Config` annotation.
 
 ### @Config
-You need to provide ID for your config via `id` parameter. This is used as identifier for your config, so it needs to be **unique**! Unless you are creating multiple configs, you can just enter your `mod id` into the parameter and be done with it./
+You need to provide ID for your config via `id` parameter. This is used as identifier for your config, so it needs to be **unique**! Unless you are creating multiple configs, you can just enter your `mod id` into the parameter and be done with it.
 
 However there are 2 more parameters that you can use for config customization:
 - `filename` - Quite obvious, this will be used as file name on your disk. **Do not include file extension, that is handled automatically**.
@@ -31,6 +31,7 @@ Config fields have to be `public`, `non-final` and `instance` fields only.
 - `double`, `double[]`
 - `String`, `String[]`
 - Enums
+- Enum arrays (since `2.2.0`)
 - Object \
 Objects are used for config nesting/splitting into multiple categories. Just include some `@Configurable` fields in the nested object instance.
 
@@ -74,6 +75,6 @@ public class MyMod {
 }
 ```
 
-Currently supported formats are `JSON`, `PROPERTIES` or `YAML`. However you're free to provide your own format.\
+Currently supported formats are `JSON`, `PROPERTIES` or `YAML`. However you're free to provide your own format.
 
 Now you're done, if you did everything correctly then you have functional config. Or you can [further improve your config](https://github.com/Toma1O6/Configuration/wiki/Improving-config-values).

@@ -12,20 +12,10 @@ dependencies {
     implementation fg.deobf("curse.maven:configuration-444699:<FILE ID>")
 }
 ```
-You also need to have mixins enabled so the configuration mixin file is remapped correctly - See issue [#8](https://github.com/Toma1O6/Configuration/issues/8)
+You also need to have mixins enabled so the configuration mixin file is remapped correctly - See issue [#8](https://github.com/Toma1O6/Configuration/issues/8). Add following properties to your run configurations
 ```
-buildscript {
-    repositories {
-        // Add mixin repository
-        maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
-    }
-    dependencies {
-        // Add mixin dependency
-        classpath 'org.spongepowered:mixingradle:0.7-SNAPSHOT'
-    }
-}
-// Add mixin plugin
-apply plugin: 'org.spongepowered.mixin'
+properties 'mixin.env.remapRefMap': 'true'
+property 'mixin.env.refMapRemappingFile', "${project.projectDir}/build/createSrgToMcp/output.srg"
 ```
 **FABRIC**
 ```

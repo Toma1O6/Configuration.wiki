@@ -1,10 +1,10 @@
 ## Home
   - [Homepage](https://github.com/Toma1O6/Configuration/wiki)
-## 3.X
+## 3.X (**Work in progress**)
   - User guide
   - Developer guide
     - [Project setup](https://github.com/Toma1O6/Configuration/wiki/Developer-guide)
-    - Config registration
+    - [Config registration](https://github.com/Toma1O6/Configuration/wiki/Config-Registration)
     - Config basics
     - Advanced topics
       - Custom descriptions

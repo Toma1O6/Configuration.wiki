@@ -3,6 +3,7 @@
 ## 3.X
   - User guide
   - Developer guide
+    - [Project setup](https://github.com/Toma1O6/Configuration/wiki/Developer-guide)
     - Config registration
     - Config basics
     - Advanced topics

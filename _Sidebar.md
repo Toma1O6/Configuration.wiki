@@ -1,7 +1,13 @@
 ## Home
   - [Homepage](https://github.com/Toma1O6/Configuration/wiki)
 ## 3.X
-  - TBD
+  - User guide
+  - Developer guide
+    - Config registration
+    - Config basics
+    - Advanced topics
+      - Custom descriptions
+      - Custom validations
 ## 2.X (Legacy)
   - Project setup
     - [Single-Loader setup](https://github.com/Toma1O6/Configuration/wiki/Project-setup-(Single%E2%80%90Loader))

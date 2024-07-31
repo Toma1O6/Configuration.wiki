@@ -7,7 +7,7 @@
     - [Config registration](https://github.com/Toma1O6/Configuration/wiki/Config-Registration)
     - [Config basics](https://github.com/Toma1O6/Configuration/wiki/Config-basics)
     - Config annotations
-      - @Comment
+      - [@Comment](https://github.com/Toma1O6/Configuration/wiki/Comments)
       - @Synchronized
       - @UpdateRestriction
       - @Range and @DecimalRange

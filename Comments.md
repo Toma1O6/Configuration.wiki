@@ -38,4 +38,5 @@ For the `number1` field no translation will be generated and `Single line untran
 For the `number2` field `First translated line` and `Second translated line` strings will be only saved into the file, but for GUI following translation keys will be generated:
 - `config.my_config_id.option.number2.comment.0`
 - `config.my_config_id.option.number2.comment.1`
+
 So now you only need to add these lines into your localization files

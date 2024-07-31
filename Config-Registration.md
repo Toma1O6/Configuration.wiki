@@ -59,4 +59,4 @@ public final class MyConfig {
 }
 ```
 
-For more details about the config annotations, visit the [Config Basics](https://github.com/Toma1O6/Configuration/wiki/Config-basics) page
+For more details about the config basic properties, visit the [Config Basics](https://github.com/Toma1O6/Configuration/wiki/Config-basics) page

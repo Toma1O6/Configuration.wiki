@@ -2,7 +2,10 @@
 This wiki provides basic knowledge about this library.
 
 ## 3.x version
-Project setup is described in `README.md` file on the [Main page](https://github.com/Toma1O6/Configuration).
+For users - See [User Guide](https://github.com/Toma1O6/Configuration/wiki/User-guide) <br>
+For developers:
+- [Setting up the workspace](https://github.com/Toma1O6/Configuration/wiki/Developer-guide)
+- [Config registration](https://github.com/Toma1O6/Configuration/wiki/Config-Registration)
 
 ## 2.x version
 _This version is no longer maintained, but the documentation will be kept here for some time in case someone still wants to develop for older versions._

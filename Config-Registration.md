@@ -5,6 +5,12 @@ _Note: You do not have to include the `group` attribute if your `configID` match
 @Config(id = "my_config_id", group = "mod_id")
 public final class MyConfig {}
 ```
+You can also change the filename if you want using the `filename` attribute under `@Config` annotation
+```java
+@Config(id = "my_config_id", filename = "MyFilename", group = "mod_id") // Config file will be generated as `MyFilename.<extension>`
+public final class MyConfig {}
+```
+
 Now you need to register the config - inside your mod constructor call the `registerConfig` method
 ```java
 public class MyMod {

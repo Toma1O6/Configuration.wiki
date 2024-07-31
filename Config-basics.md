@@ -54,6 +54,3 @@ For the `fullKey` translation key would be `config.config_id.option.fieldA.field
   - enum[]
 - Objects
   - any object, must contain `@Configurable` fields otherwise it won't generate any fields
-
-## Special annotations
-### 

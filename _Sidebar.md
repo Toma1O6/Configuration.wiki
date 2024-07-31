@@ -9,7 +9,7 @@
     - Config annotations
       - [@Comment](https://github.com/Toma1O6/Configuration/wiki/Comments)
       - @Synchronized
-      - @UpdateRestriction
+      - [@UpdateRestriction](https://github.com/Toma1O6/Configuration/wiki/Update-restrictions)
       - @Range and @DecimalRange
       - @StringPattern
       - @FixedSize

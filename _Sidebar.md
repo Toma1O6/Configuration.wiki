@@ -7,6 +7,17 @@
     - [Config registration](https://github.com/Toma1O6/Configuration/wiki/Config-Registration)
     - Config basics
     - Config annotations
+      - @Comment
+      - @Synchronized
+      - @UpdateRestriction
+      - @Range and @DecimalRange
+      - @StringPattern
+      - @FixedSize
+      - GUI annotations
+        - @Slider
+        - @NumberFormat
+        - @ColorValue
+        - @CharacterLimit
     - Advanced topics
       - Custom descriptions
       - Custom validations

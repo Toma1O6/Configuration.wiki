@@ -8,7 +8,7 @@
     - [Config basics](https://github.com/Toma1O6/Configuration/wiki/Config-basics)
     - Config annotations
       - [@Comment](https://github.com/Toma1O6/Configuration/wiki/Comments)
-      - @Synchronized
+      - [@Synchronized](https://github.com/Toma1O6/Configuration/wiki/Config-synchronization)
       - [@UpdateRestriction](https://github.com/Toma1O6/Configuration/wiki/Update-restrictions)
       - @Range and @DecimalRange
       - @StringPattern

@@ -10,7 +10,7 @@
     - Advanced topics
       - Custom descriptions
       - Custom validations
-## 2.X (Legacy)
+## 2.X
   - Project setup
     - [Single-Loader setup](https://github.com/Toma1O6/Configuration/wiki/Project-setup-(Single%E2%80%90Loader))
     - [Multi-Loader setup](https://github.com/Toma1O6/Configuration/wiki/Project-setup-(Multi%E2%80%90loader)) - 1.21+

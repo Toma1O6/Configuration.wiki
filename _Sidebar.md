@@ -10,7 +10,7 @@
       - [@Comment](https://github.com/Toma1O6/Configuration/wiki/Comments)
       - [@Synchronized](https://github.com/Toma1O6/Configuration/wiki/Config-synchronization)
       - [@UpdateRestriction](https://github.com/Toma1O6/Configuration/wiki/Update-restrictions)
-      - @Range and @DecimalRange
+      - [@Range and @DecimalRange](https://github.com/Toma1O6/Configuration/wiki/Numeric-range-restrictions)
       - @StringPattern
       - @FixedSize
       - GUI annotations

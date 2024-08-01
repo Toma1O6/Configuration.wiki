@@ -2,6 +2,8 @@
   - [Homepage](https://github.com/Toma1O6/Configuration/wiki)
 ## 3.X (**Work in progress**)
   - User guide
+    - Mod basics
+    - Server operations
   - Developer guide
     - [Project setup](https://github.com/Toma1O6/Configuration/wiki/Developer-guide)
     - [Config registration](https://github.com/Toma1O6/Configuration/wiki/Config-Registration)

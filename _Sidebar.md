@@ -15,7 +15,7 @@
       - [@FixedSize](https://github.com/Toma1O6/Configuration/wiki/Array-sizing)
       - GUI annotations
         - [@Slider](https://github.com/Toma1O6/Configuration/wiki/Gui-Sliders)
-        - @NumberFormat
+        - [@NumberFormat](https://github.com/Toma1O6/Configuration/wiki/Number-formatting)
         - @ColorValue
         - @CharacterLimit
     - Advanced topics

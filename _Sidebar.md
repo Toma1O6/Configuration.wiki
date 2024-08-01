@@ -12,7 +12,7 @@
       - [@UpdateRestriction](https://github.com/Toma1O6/Configuration/wiki/Update-restrictions)
       - [@Range and @DecimalRange](https://github.com/Toma1O6/Configuration/wiki/Numeric-range-restrictions)
       - [@StringPattern](https://github.com/Toma1O6/Configuration/wiki/Text-limitations)
-      - @FixedSize
+      - [@FixedSize](https://github.com/Toma1O6/Configuration/wiki/Array-sizing)
       - GUI annotations
         - @Slider
         - @NumberFormat

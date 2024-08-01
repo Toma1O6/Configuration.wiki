@@ -22,7 +22,7 @@
         - [@CharacterLimit](https://github.com/Toma1O6/Configuration/wiki/Character-limits)
     - Advanced topics
       - [Custom descriptions](https://github.com/Toma1O6/Configuration/wiki/Creation-of-custom-descriptions)
-      - Custom validations
+      - [Custom validations](https://github.com/Toma1O6/Configuration/wiki/Custom-validations)
 ## 2.X
   - Project setup
     - [Single-Loader setup](https://github.com/Toma1O6/Configuration/wiki/Project-setup-(Single%E2%80%90Loader))

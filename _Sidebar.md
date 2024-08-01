@@ -21,7 +21,7 @@
         - [@ColorValue](https://github.com/Toma1O6/Configuration/wiki/Color-Selector)
         - [@CharacterLimit](https://github.com/Toma1O6/Configuration/wiki/Character-limits)
     - Advanced topics
-      - Custom descriptions
+      - [Custom descriptions](https://github.com/Toma1O6/Configuration/wiki/Creation-of-custom-descriptions)
       - Custom validations
 ## 2.X
   - Project setup

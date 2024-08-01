@@ -16,7 +16,7 @@
       - GUI annotations
         - [@Slider](https://github.com/Toma1O6/Configuration/wiki/Gui-Sliders)
         - [@NumberFormat](https://github.com/Toma1O6/Configuration/wiki/Number-formatting)
-        - @ColorValue
+        - [@ColorValue](https://github.com/Toma1O6/Configuration/wiki/Color-Selector)
         - @CharacterLimit
     - Advanced topics
       - Custom descriptions

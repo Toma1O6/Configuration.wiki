@@ -19,7 +19,7 @@
         - [@Slider](https://github.com/Toma1O6/Configuration/wiki/Gui-Sliders)
         - [@NumberFormat](https://github.com/Toma1O6/Configuration/wiki/Number-formatting)
         - [@ColorValue](https://github.com/Toma1O6/Configuration/wiki/Color-Selector)
-        - @CharacterLimit
+        - [@CharacterLimit](https://github.com/Toma1O6/Configuration/wiki/Character-limits)
     - Advanced topics
       - Custom descriptions
       - Custom validations

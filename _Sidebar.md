@@ -14,7 +14,7 @@
       - [@StringPattern](https://github.com/Toma1O6/Configuration/wiki/Text-limitations)
       - [@FixedSize](https://github.com/Toma1O6/Configuration/wiki/Array-sizing)
       - GUI annotations
-        - @Slider
+        - [@Slider](https://github.com/Toma1O6/Configuration/wiki/Gui-Sliders)
         - @NumberFormat
         - @ColorValue
         - @CharacterLimit

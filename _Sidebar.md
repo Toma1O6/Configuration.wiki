@@ -11,7 +11,7 @@
       - [@Synchronized](https://github.com/Toma1O6/Configuration/wiki/Config-synchronization)
       - [@UpdateRestriction](https://github.com/Toma1O6/Configuration/wiki/Update-restrictions)
       - [@Range and @DecimalRange](https://github.com/Toma1O6/Configuration/wiki/Numeric-range-restrictions)
-      - @StringPattern
+      - [@StringPattern](https://github.com/Toma1O6/Configuration/wiki/Text-limitations)
       - @FixedSize
       - GUI annotations
         - @Slider

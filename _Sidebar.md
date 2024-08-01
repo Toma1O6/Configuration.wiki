@@ -1,6 +1,6 @@
 ## Home
   - [Homepage](https://github.com/Toma1O6/Configuration/wiki)
-## 3.X (**Work in progress**)
+## 3.X
   - User guide
     - Mod basics
   - Developer guide

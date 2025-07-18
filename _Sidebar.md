@@ -1,8 +1,8 @@
 ## Home
   - [Homepage](https://github.com/Toma1O6/Configuration/wiki)
 ## Versions & migrations
-  - 3.x
-  - [4.x](https://github.com/Toma1O6/Configuration/wiki/4.0-%E2%80%90-Migration-guide-and-version-overview)
+  - 3.0
+  - [4.0](https://github.com/Toma1O6/Configuration/wiki/4.0-%E2%80%90-Migration-guide-and-version-overview)
 ## 4.X - In development
   - Config annotations
     - @Requires

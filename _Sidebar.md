@@ -1,5 +1,15 @@
 ## Home
   - [Homepage](https://github.com/Toma1O6/Configuration/wiki)
+## Versions & migrations
+  - Migration 2.x -> 3.x
+  - Migration 3.x -> 4.x
+## 4.X - In development
+  - Config annotations
+    - @Requires
+      - @LoadedMod
+      - @ConfigValue
+      - @CustomDependency
+        - DependencyValidator
 ## 3.X
   - User guide
     - [Mod basics](https://github.com/Toma1O6/Configuration/wiki/User-guide)

@@ -6,6 +6,10 @@ repositories {
         name 'Configuration'
         url 'https://api.repsy.io/mvn/toma/public/'
     }
+    maven {
+        name 'Configuration backup maven'
+        url 'https://repo.repsy.io/mvn/toma/public/'
+    }
 }
 ```
 

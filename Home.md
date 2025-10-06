@@ -1,7 +1,7 @@
 # Welcome to Configuration API wiki
 This wiki provides basic knowledge about this library.
 
-## 3.x version
+## 3.x and newer versions
 For users - See [User Guide](https://github.com/Toma1O6/Configuration/wiki/User-guide) <br>
 For developers:
 - [Setting up the workspace](https://github.com/Toma1O6/Configuration/wiki/Developer-guide)
